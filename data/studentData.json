@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Choi Jin-bum",
+    "age": 27,
+    "studentId": "202239882",
+    "major": "Crtificial Intelligence"
+  },
+  {
+    "name": "Lee Young-hee",
+    "age": 21,
+    "studentId": "2024002",
+    "major": "Artificial Intelligence"
+  },
+  {
+    "name": "Kim Cheol-su",
+    "age": 23,
+    "studentId": "2023115",
+    "major": "Software Engineering"
+  }
+]
